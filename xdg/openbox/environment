@@ -1,0 +1,2 @@
+export XDG_CURRENT_DESKTOP=Openbox
+export NO_AT_BRIDGE=1

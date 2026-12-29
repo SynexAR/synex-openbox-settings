@@ -1,0 +1,26 @@
+# Synex — jgmenu
+# Genera el menú de aplicaciones desde los .desktop del sistema (XDG)
+csv_cmd = synex-jgmenu
+
+position_mode = pointer
+menu_width = 240
+menu_radius = 4
+menu_border = 1
+menu_valign = bottom
+
+item_height = 26
+item_padding_x = 8
+item_radius = 3
+
+font = Inter 10
+icon_size = 22
+show_title = 0
+
+# Colores Synex (#rrggbb alpha 0-100)
+color_menu_bg     = #111111 100
+color_menu_border = #2a2a2a 100
+color_norm_bg     = #111111 0
+color_norm_fg     = #d0d0d0 100
+color_sel_bg      = #f8671a 100
+color_sel_fg      = #111111 100
+color_sep_fg      = #2a2a2a 100

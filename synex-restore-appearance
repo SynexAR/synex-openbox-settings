@@ -1,0 +1,23 @@
+#!/bin/bash
+#
+# synex-restore-appearance — Restore default appearance for Synex.
+#
+
+set -e
+
+# Visual conf from skel (jgmenu, nitrogen, sakura)
+mkdir -p "$HOME/.config"
+cp -rfT /etc/skel/.config "$HOME/.config"
+
+# GTK accents override
+if [ -f /etc/xdg/gtk-3.0/gtk.css ]; then
+    mkdir -p "$HOME/.config/gtk-3.0"
+    cp -f /etc/xdg/gtk-3.0/gtk.css "$HOME/.config/gtk-3.0/gtk.css"
+fi
+if [ -f /etc/xdg/gtk-4.0/gtk.css ]; then
+    mkdir -p "$HOME/.config/gtk-4.0"
+    cp -f /etc/xdg/gtk-4.0/gtk.css "$HOME/.config/gtk-4.0/gtk.css"
+fi
+
+echo "Synex appearance restored."
+echo "Log out and log back in to apply all changes."

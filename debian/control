@@ -1,0 +1,33 @@
+Source: synex-openbox-settings
+Section: x11
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: synex-openbox-settings
+Architecture: all
+Depends: ${misc:Depends},
+ openbox,
+ brightnessctl,
+ brightness-udev,
+ tint2,
+ jgmenu,
+ dex,
+ sakura,
+ pcmanfm,
+ nitrogen,
+ dunst,
+ obconf,
+ librsvg2-common,
+ fonts-inter,
+ lxpolkit,
+ papirus-icon-theme,
+ gnome-themes-extra,
+ synex-gtk-defaults,
+ synex-wallpapers
+Description: Openbox session configuration and theming for Synex
+ Default Openbox environment for the Synex Openbox flavour: window manager
+ configuration, tint2 panel, jgmenu menu, sakura and nitrogen defaults, the
+ Synex Openbox theme, GTK3 settings and default application associations.

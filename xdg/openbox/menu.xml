@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_menu xmlns="http://openbox.org/"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://openbox.org/ file:///usr/share/openbox/menu.xsd">
+
+<menu id="root-menu" label="Synex">
+  <item label="Terminal">
+    <action name="Execute"><command>sakura</command></action>
+  </item>
+  <separator />
+  <item label="Configurar Openbox">
+    <action name="Execute"><command>obconf</command></action>
+  </item>
+  <item label="Recargar configuración">
+    <action name="Reconfigure" />
+  </item>
+  <item label="Reiniciar Openbox">
+    <action name="Restart" />
+  </item>
+  <separator />
+  <item label="Cerrar sesión">
+    <action name="Exit" />
+  </item>
+</menu>
+</openbox_menu>

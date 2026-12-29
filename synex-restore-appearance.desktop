@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Restore Synex Appearance
+Name[es]=Restaurar apariencia de Synex
+Comment=Restore the default Synex look and feel
+Comment[es]=Restaura la apariencia predeterminada de Synex
+Exec=synex-restore-appearance
+Icon=preferences-desktop-theme
+Terminal=true
+Categories=Settings;DesktopSettings;

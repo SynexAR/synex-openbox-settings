@@ -1,0 +1,64 @@
+# Synex — Openbox 3
+# Paleta: naranja #f8671a · oscuros #111111/#1a1a1a · texto #ffffff/#d0d0d0
+
+border.width: 2
+padding.width: 6
+padding.height: 4
+window.handle.width: 0
+window.client.padding.width: 0
+window.client.padding.height: 0
+
+window.active.border.color: #f8671a
+window.inactive.border.color: #2a2a2a
+
+window.active.title.bg: flat solid
+window.active.title.bg.color: #1a1a1a
+window.active.label.bg: parentrelative
+window.active.label.text.color: #ffffff
+
+window.inactive.title.bg: flat solid
+window.inactive.title.bg.color: #141414
+window.inactive.label.bg: parentrelative
+window.inactive.label.text.color: #888888
+
+window.label.text.justify: left
+
+window.active.button.unpressed.bg: parentrelative
+window.active.button.unpressed.image.color: #f8671a
+window.active.button.hover.bg: flat solid
+window.active.button.hover.bg.color: #2a2a2a
+window.active.button.hover.image.color: #ffffff
+window.active.button.pressed.bg: flat solid
+window.active.button.pressed.bg.color: #f8671a
+window.active.button.pressed.image.color: #111111
+
+window.inactive.button.unpressed.bg: parentrelative
+window.inactive.button.unpressed.image.color: #666666
+window.inactive.button.hover.bg: flat solid
+window.inactive.button.hover.bg.color: #2a2a2a
+window.inactive.button.hover.image.color: #cccccc
+
+menu.border.width: 1
+menu.border.color: #2a2a2a
+menu.title.bg: flat solid
+menu.title.bg.color: #111111
+menu.title.text.color: #ffffff
+menu.title.text.justify: center
+menu.items.bg: flat solid
+menu.items.bg.color: #1a1a1a
+menu.items.text.color: #d0d0d0
+menu.items.disabled.text.color: #555555
+menu.items.active.bg: flat solid
+menu.items.active.bg.color: #f8671a
+menu.items.active.text.color: #111111
+menu.separator.color: #2a2a2a
+
+osd.border.width: 1
+osd.border.color: #2a2a2a
+osd.bg: flat solid
+osd.bg.color: #1a1a1a
+osd.label.text.color: #ffffff
+osd.hilight.bg: flat solid
+osd.hilight.bg.color: #f8671a
+osd.unhilight.bg: flat solid
+osd.unhilight.bg.color: #333333

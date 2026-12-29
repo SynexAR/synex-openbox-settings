@@ -1,0 +1,10 @@
+# Synex — autostart de la sesión Openbox
+
+# Panel (primero, para que registre el systray)
+tint2 &
+
+# Fondo de pantalla (reaplica el último guardado con nitrogen)
+nitrogen --restore &
+
+# Autostart XDG con un pequeño delay para que el systray de tint2 esté listo
+dex -a &

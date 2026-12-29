@@ -1,0 +1,41 @@
+synex-openbox-settings (1.0.3) trixie; urgency=medium
+
+  * Added nitrogen.cfg with default wallpaper dir to skel dir.
+
+ -- Synex Team <root@synex.ar>  Tue, 30 Jun 2026 22:00:00 -0300
+
+synex-openbox-settings (1.0.2) trixie; urgency=medium
+
+  * debian/install: drop /etc/gtk-3.0/settings.ini, now provided by
+    synex-gtk-defaults as a shared system-wide default (received via the
+    existing dependency).
+
+ -- Synex Team <root@synex.ar>  Fri, 05 Jun 2026 02:00:00 -0300
+
+synex-openbox-settings (1.0.1) trixie; urgency=medium
+
+  * rc.xml: add multimedia key bindings — volume control (raise, lower,
+    mute) via wpctl (PipeWire/WirePlumber) and screen brightness (raise,
+    lower) via brightnessctl.
+  * debian/control: add brightnessctl and brightness-udev to Depends,
+    required by the brightness key bindings.
+  * jgmenu: localize the fixed menu items — terminal, log out, restart and
+    shut down — based on the session locale (es, en, fr, de, it, ja), with
+    English fallback; they were previously hardcoded in Spanish.
+  * jgmenu: replace csv_cmd=apps and the static prepend.csv/append.csv with
+    the synex-jgmenu generator, which emits the fixed items into the root
+    menu instead of nesting them under the System submenu.
+
+ -- Synex Team <root@synex.ar>  Sat, 06 Jun 2026 22:45:00 -0300
+
+synex-openbox-settings (1.0.0) trixie; urgency=medium
+
+  * Initial release: Openbox session configuration and Synex theming for
+    the Synex Openbox flavour.
+    - Openbox config: rc.xml, menu.xml, autostart, environment
+    - tint2 panel, jgmenu, sakura and nitrogen defaults (skel)
+    - Synex Openbox theme (openbox-3: themerc + button masks)
+    - GTK3 settings.ini (Adwaita-dark, Papirus-Dark, Inter)
+    - default application associations (mimeapps.list)
+
+ -- Synex Team <root@synex.ar>  Fri, 05 Jun 2026 02:00:00 -0300
